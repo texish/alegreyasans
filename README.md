@@ -4,7 +4,7 @@ Alegreya Sans is a sans-serif typeface by Juan Pablo del Peral at Huerta Tipogr√
 
 Scripts: Latin, Greek, and Cyrillic.
 
-Styles: Thin, light, regular, medium, bold, extrabold, and black, each upright and italic. The files of its small capitals are included in the folder `fonts/AlegreyaSansSC`.
+Styles: Thin, light, regular, medium, bold, extrabold, and black, each upright and italic, and small capitals in all of these.
 
 Add it to a project:
 
